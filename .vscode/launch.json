@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Backend: serve dashboard (debug)", "type": "debugpy", "request": "launch", "module": "app.cli",
+     "args": ["serve"], "cwd": "${workspaceFolder}/backend", "envFile": "${workspaceFolder}/.env"},
+    {"name": "Tests: pytest", "type": "debugpy", "request": "launch", "module": "pytest", "args": ["-q"],
+     "cwd": "${workspaceFolder}", "envFile": "${workspaceFolder}/.env"}
+  ]
+}

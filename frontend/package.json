@@ -1,0 +1,9 @@
+{
+  "name": "llm-drift-monitor-dashboard",
+  "private": true,
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "react": "19.2.8", "react-dom": "19.2.8" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

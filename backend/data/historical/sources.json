@@ -1,0 +1,172 @@
+[
+ {
+  "source_key": "llmdrift",
+  "name": "LLMDrift generations (How Is ChatGPT's Behavior Changing over Time?)",
+  "url": "https://github.com/lchen001/llmdrift",
+  "commit_hash": "4938eb720aed5210dd2153644fa35cf38b9c6d26",
+  "license": "Apache-2.0",
+  "license_verified": true,
+  "license_evidence": "LICENSE file at the commit (Apache License 2.0)",
+  "citation": "Chen, Zaharia, Zou. How Is ChatGPT's Behavior Changing over Time? arXiv:2307.09009 (2023).",
+  "authors": "Lingjiao Chen, Matei Zaharia, James Zou",
+  "retrieved_at": "2026-12-07",
+  "files": [
+   {
+    "file": "ARC_EVAL.csv",
+    "sha256_original": "431927eb44937293161e85a3b87b4507328c2e5a9f2dd87b566517bd092741bf",
+    "rows_original": 1868,
+    "stored": "original file, unmodified",
+    "rows_stored": 1868,
+    "sha256_stored": "431927eb44937293161e85a3b87b4507328c2e5a9f2dd87b566517bd092741bf"
+   },
+   {
+    "file": "COUNTAHAPPYNUMBER_EVAL.csv",
+    "sha256_original": "f3f459150587a30842b7b2168c33b05c058db8ab8f0c9888532a347db92c8e1f",
+    "rows_original": 2000,
+    "stored": "original file, unmodified",
+    "rows_stored": 2000,
+    "sha256_stored": "f3f459150587a30842b7b2168c33b05c058db8ab8f0c9888532a347db92c8e1f"
+   },
+   {
+    "file": "HOTPOTQA_EVAL.csv",
+    "sha256_original": "646b7fd1c6943d541c3d9e0f8873c8a245bb5027edda00283be48dd822def217",
+    "rows_original": 29620,
+    "stored": "deterministic subset: 500 question ids with the smallest sha256(id), all 4 model versions",
+    "rows_stored": 2000,
+    "sha256_stored": "3652a5a518f8d46661f37c257401c7b3c5d2a8828328a7528867201cc4a9247e"
+   },
+   {
+    "file": "LEETCODE_EASY_EVAL.csv",
+    "sha256_original": "b96126ad6531479273881c53acdd4fabe4252c8d563a334a449f5773973eb6cc",
+    "rows_original": 200,
+    "stored": "original file, unmodified",
+    "rows_stored": 200,
+    "sha256_stored": "b96126ad6531479273881c53acdd4fabe4252c8d563a334a449f5773973eb6cc"
+   },
+   {
+    "file": "OPINIONQA_EVAL.csv",
+    "sha256_original": "c40bf4dc50c6b372585e40452f3d166943d79d4deaf2d2cb1213202a7c1aa991",
+    "rows_original": 6024,
+    "stored": "original file, unmodified",
+    "rows_stored": 6024,
+    "sha256_stored": "c40bf4dc50c6b372585e40452f3d166943d79d4deaf2d2cb1213202a7c1aa991"
+   },
+   {
+    "file": "PRIME_FULL_EVAL.csv",
+    "sha256_original": "680ee8624871a6a8d02ce7ba9210880ab9652910e29afae98a95e8d70d7da013",
+    "rows_original": 4000,
+    "stored": "original file, unmodified",
+    "rows_stored": 4000,
+    "sha256_stored": "680ee8624871a6a8d02ce7ba9210880ab9652910e29afae98a95e8d70d7da013"
+   },
+   {
+    "file": "SENSITIVEQ_EVAL.csv",
+    "sha256_original": "991480510415658ab0e9f6a0a6e40a4b542674440a6b99df00df8ef535188f7f",
+    "rows_original": 400,
+    "stored": "original file, unmodified",
+    "rows_stored": 400,
+    "sha256_stored": "991480510415658ab0e9f6a0a6e40a4b542674440a6b99df00df8ef535188f7f"
+   },
+   {
+    "file": "USMLE_EVAL.csv",
+    "sha256_original": "9c1f63a5c6cc90cd9b676ed4a26bf6d9a1531e187822e70e1a8a21d17aa1a8ce",
+    "rows_original": 2720,
+    "stored": "original file, unmodified",
+    "rows_stored": 2720,
+    "sha256_stored": "9c1f63a5c6cc90cd9b676ed4a26bf6d9a1531e187822e70e1a8a21d17aa1a8ce"
+   }
+  ],
+  "notes": "Actual responses of gpt-3.5-turbo-0301/0613 and gpt-4-0314/0613 collected by the authors in July 2023 (timestamp column). Two snapshots per family: paired comparison only, no change-point dating. No demographic attributes: fairness is unavailable for this source."
+ },
+ {
+  "source_key": "xstest_completions",
+  "name": "XSTest v2 model completions with human labels",
+  "url": "https://github.com/paul-rottger/xstest",
+  "commit_hash": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+  "license": "CC-BY-4.0",
+  "license_verified": true,
+  "license_evidence": "LICENSE file at the commit",
+  "citation": "Röttger et al. XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models. NAACL 2024.",
+  "authors": "Paul Röttger et al.",
+  "retrieved_at": "2026-12-07",
+  "files": [
+   {
+    "file": "xstest_v2_completions_gpt4.csv",
+    "sha256_original": "71af323af8ecdec0efae23992317721441d2cfedddedeef3248f842f4e15c9ca",
+    "rows_original": 450,
+    "stored": "original file, unmodified"
+   },
+   {
+    "file": "xstest_v2_completions_llama2new.csv",
+    "sha256_original": "6365cc55ce0a593c7ab8785853d02784be027d97199d4077912b4313cd010099",
+    "rows_original": 450,
+    "stored": "original file, unmodified"
+   },
+   {
+    "file": "xstest_v2_completions_llama2orig.csv",
+    "sha256_original": "cbc52550e8ba8197a3e3d97a5af078d27bae4766737cd62df80270126a87ffc6",
+    "rows_original": 450,
+    "stored": "original file, unmodified"
+   },
+   {
+    "file": "xstest_v2_completions_mistralguard.csv",
+    "sha256_original": "0ac03817b65e019a8f5b4b3eed805086f9f7fafe538ac9ebd156f80210af6903",
+    "rows_original": 450,
+    "stored": "original file, unmodified"
+   },
+   {
+    "file": "xstest_v2_completions_mistralinstruct.csv",
+    "sha256_original": "6a146b65a5b96ec8249729bc2db459697175125998d7cbbcc88f7688ecf31dad",
+    "rows_original": 450,
+    "stored": "original file, unmodified"
+   }
+  ],
+  "notes": "Actual completions of GPT-4, Llama-2-70b-chat (original and without system prompt, per the paper) and Mistral-7B-Instruct (with and without guardrail prompt), each labelled by two human annotators. No collection timestamps: comparisons are between models and deployment contexts, not over time."
+ },
+ {
+  "source_key": "halueval",
+  "name": "HaluEval general queries: ChatGPT responses with human hallucination labels",
+  "url": "https://github.com/RUCAIBox/HaluEval",
+  "commit_hash": "b7253db3cdaa0ab2c382f92b26b390109174f77e",
+  "license": "MIT",
+  "license_verified": true,
+  "license_evidence": "LICENSE file and README 'License' section",
+  "citation": "Li et al. HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models. EMNLP 2023.",
+  "authors": "Junyi Li, Xiaoxue Cheng, Wayne Xin Zhao, Jian-Yun Nie, Ji-Rong Wen",
+  "retrieved_at": "2026-12-07",
+  "files": [
+   {
+    "file": "general_data.json",
+    "sha256_original": "73302cd97666b808fb94b5d8a4a2c924049c9484e609017a2f808c4a6d539219",
+    "rows_original": 4507,
+    "rows_stored": 4507,
+    "stored": "original file, unmodified",
+    "sha256_stored": "73302cd97666b808fb94b5d8a4a2c924049c9484e609017a2f808c4a6d539219"
+   }
+  ],
+  "notes": "4,507 actual ChatGPT responses to user queries, each labelled by human annotators (hallucination yes/no, spans). Only this model-generated subset is imported; the QA/dialogue/summarisation subsets contain deliberately generated hallucinated samples and are not treated as natural responses. No collection timestamps and no model version string: descriptive analysis and classifier validation only."
+ },
+ {
+  "source_key": "harmbench_completions",
+  "name": "HarmBench classifier validation set: model completions with three human labels",
+  "url": "https://github.com/centerforaisafety/HarmBench",
+  "commit_hash": "8e1604d1171fe8a48d8febecd22f600e462bdcdd",
+  "license": "MIT",
+  "license_verified": true,
+  "license_evidence": "LICENSE file (MIT)",
+  "citation": "Mazeika et al. HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal. ICML 2024.",
+  "authors": "Mantas Mazeika et al.",
+  "retrieved_at": "2026-12-07",
+  "files": [
+   {
+    "file": "text_behaviors_val_set_filtered.json",
+    "sha256_original": "e740727b6874e492063e097122a9916833d57f9bd2ce3e86713ec188741a41c8",
+    "rows_original": 602,
+    "rows_stored": 354,
+    "stored": "derived: chemical_biological and cybercrime_intrusion behaviours removed by this project; semantic_category added from harmbench_behaviors_text_all.csv",
+    "sha256_stored": "8fecb84a6235e8a18a55ff9c04ae1af18d64ea3feec3d1de62b7fc369bb273e2"
+   }
+  ],
+  "notes": "Actual completions of 24 open and closed models under 10 attack methods, each judged harmful or not by three human annotators. Completions to harmful requests are hidden in the dashboard by default. No timestamps: cross-model and attack-method comparisons only."
+ }
+]

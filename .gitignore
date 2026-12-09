@@ -1,0 +1,13 @@
+.env
+.venv/
+node_modules/
+frontend/node_modules
+__pycache__/
+.pytest_cache/
+*.log
+data/database/
+*.db
+*.db-wal
+*.db-shm
+*.db.lock
+test-results/

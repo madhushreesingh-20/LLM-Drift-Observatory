@@ -1,0 +1,6 @@
+-r requirements.txt
+# Tests (scripts\run_tests.bat). Starlette's test client uses httpx2.
+pytest==9.1.1
+httpx2==2.13.1
+# Optional: the browser end-to-end demonstration test (tests/test_browser_demo.py) runs only when Playwright and its
+# Chromium are installed (pip install playwright==1.63.0 && python -m playwright install chromium); otherwise it is skipped.

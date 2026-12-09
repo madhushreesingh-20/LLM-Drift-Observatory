@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Setup Project", "type": "shell", "command": "scripts\\setup.bat",
+     "options": {"env": {"NOPAUSE": "1"}, "shell": {"executable": "cmd.exe", "args": ["/d", "/c"]}}, "problemMatcher": []},
+    {"label": "Start Project", "type": "shell", "command": "scripts\\start_all.bat",
+     "options": {"env": {"NOPAUSE": "1"}, "shell": {"executable": "cmd.exe", "args": ["/d", "/c"]}}, "problemMatcher": []},
+    {"label": "Run Tests", "type": "shell", "command": "scripts\\run_tests.bat", "group": "test",
+     "options": {"env": {"NOPAUSE": "1"}, "shell": {"executable": "cmd.exe", "args": ["/d", "/c"]}}, "problemMatcher": []},
+    {"label": "Validate Detector", "type": "shell", "command": "scripts\\validate.bat",
+     "options": {"env": {"NOPAUSE": "1"}, "shell": {"executable": "cmd.exe", "args": ["/d", "/c"]}}, "problemMatcher": []},
+    {"label": "Reset Demo Session", "type": "shell", "command": "scripts\\reset_demo.bat",
+     "options": {"env": {"NOPAUSE": "1"}, "shell": {"executable": "cmd.exe", "args": ["/d", "/c"]}}, "problemMatcher": []}
+  ]
+}

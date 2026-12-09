@@ -1,0 +1,5 @@
+# Runtime (tested with Python 3.13.18 on these exact versions). Python 3.12 or 3.13 is required.
+numpy==2.5.3
+scipy==1.18.1
+starlette==1.7.0
+uvicorn==0.54.0
